@@ -1,0 +1,11 @@
+lab-runs/
+*.pyc
+__pycache__/
+.env
+.env.*
+*.safetensors
+*.bin
+.venv/
+node_modules/
+experiments/results/run-*/
+experiments/challenge/run-*.json
