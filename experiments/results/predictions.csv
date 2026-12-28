@@ -1,0 +1,2017 @@
+﻿policy,mode,seed,id,family,headers,expected,predicted,status
+fixed,substring,,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,substring,,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+fixed,substring,,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+fixed,substring,,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+fixed,substring,,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+fixed,substring,,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+fixed,substring,,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+fixed,substring,,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,substring,,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,substring,,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+fixed,substring,,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+fixed,substring,,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,substring,,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,substring,,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+fixed,substring,,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+fixed,substring,,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]","[3, 1, 2]",wrong
+fixed,substring,,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]","[3, 1, 2]",wrong
+fixed,substring,,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,substring,,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[1, 2, 5]",wrong
+fixed,substring,,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 3, 1]",wrong
+fixed,substring,,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,substring,,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 1, 3]",wrong
+fixed,substring,,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,substring,,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 2]",wrong
+fixed,substring,,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]",null,review
+fixed,substring,,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]",null,review
+fixed,substring,,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]",null,review
+fixed,substring,,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+fixed,substring,,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+fixed,substring,,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+fixed,substring,,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+fixed,substring,,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+fixed,substring,,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+fixed,substring,,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+fixed,substring,,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+fixed,substring,,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+fixed,substring,,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+fixed,substring,,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+fixed,substring,,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+fixed,substring,,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]",null,review
+fixed,substring,,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]",null,review
+fixed,substring,,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]",null,review
+fixed,substring,,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+fixed,substring,,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+fixed,substring,,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+fixed,substring,,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+fixed,substring,,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+fixed,substring,,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+fixed,substring,,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]",null,review
+fixed,substring,,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]",null,review
+fixed,substring,,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]",null,review
+fixed,substring,,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+fixed,substring,,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+fixed,substring,,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+fixed,substring,,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+fixed,substring,,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+fixed,substring,,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+fixed,substring,,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]",null,review
+fixed,substring,,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]",null,review
+fixed,substring,,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]",null,review
+fixed,substring,,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+fixed,substring,,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+fixed,substring,,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+fixed,substring,,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+fixed,substring,,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+fixed,substring,,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+fixed,substring,,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+fixed,substring,,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+fixed,substring,,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+fixed,substring,,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+fixed,substring,,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+fixed,substring,,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+fixed,substring,,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,"[2, 3, 4]",wrong
+fixed,substring,,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,"[3, 2, 1]",wrong
+fixed,substring,,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,"[1, 2, 3]",wrong
+fixed,substring,,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,"[3, 1, 2]",wrong
+fixed,substring,,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,"[2, 4, 3]",wrong
+fixed,substring,,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,"[2, 4, 1]",wrong
+fixed,substring,,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,"[2, 5, 1]",wrong
+fixed,substring,,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,"[4, 1, 2]",wrong
+fixed,substring,,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,"[1, 4, 3]",wrong
+fixed,substring,,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,"[1, 5, 2]",wrong
+fixed,substring,,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,"[5, 1, 2]",wrong
+fixed,substring,,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,"[5, 4, 1]",wrong
+fixed,substring,,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,"[1, 4, 5]",wrong
+fixed,substring,,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,"[3, 2, 1]",wrong
+fixed,substring,,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,"[2, 3, 4]",wrong
+fixed,substring,,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+fixed,substring,,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+fixed,substring,,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+fixed,substring,,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,"[3, 2, 1]",wrong
+fixed,substring,,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,"[2, 3, 4]",wrong
+fixed,substring,,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,"[2, 1, 4]",wrong
+fixed,substring,,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,"[2, 1, 3]",wrong
+fixed,substring,,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,"[3, 4, 2]",wrong
+fixed,substring,,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,"[1, 4, 2]",wrong
+fixed,exact,,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,exact,,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+fixed,exact,,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+fixed,exact,,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+fixed,exact,,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+fixed,exact,,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+fixed,exact,,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+fixed,exact,,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,exact,,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,exact,,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+fixed,exact,,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+fixed,exact,,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,exact,,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,exact,,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+fixed,exact,,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+fixed,exact,,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]","[3, 5, 2]",correct
+fixed,exact,,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,exact,,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,exact,,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+fixed,exact,,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,exact,,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,exact,,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+fixed,exact,,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,exact,,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+fixed,exact,,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]",null,review
+fixed,exact,,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]",null,review
+fixed,exact,,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]",null,review
+fixed,exact,,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+fixed,exact,,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+fixed,exact,,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+fixed,exact,,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+fixed,exact,,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+fixed,exact,,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+fixed,exact,,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+fixed,exact,,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+fixed,exact,,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+fixed,exact,,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+fixed,exact,,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+fixed,exact,,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+fixed,exact,,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]",null,review
+fixed,exact,,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]",null,review
+fixed,exact,,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]",null,review
+fixed,exact,,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+fixed,exact,,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+fixed,exact,,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+fixed,exact,,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+fixed,exact,,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+fixed,exact,,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+fixed,exact,,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]",null,review
+fixed,exact,,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]",null,review
+fixed,exact,,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]",null,review
+fixed,exact,,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+fixed,exact,,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+fixed,exact,,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+fixed,exact,,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+fixed,exact,,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+fixed,exact,,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+fixed,exact,,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]",null,review
+fixed,exact,,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]",null,review
+fixed,exact,,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]",null,review
+fixed,exact,,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+fixed,exact,,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+fixed,exact,,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+fixed,exact,,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+fixed,exact,,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+fixed,exact,,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+fixed,exact,,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+fixed,exact,,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+fixed,exact,,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+fixed,exact,,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+fixed,exact,,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+fixed,exact,,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+fixed,exact,,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+fixed,exact,,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+fixed,exact,,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+fixed,exact,,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+fixed,exact,,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+fixed,exact,,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+fixed,exact,,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+fixed,exact,,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+fixed,exact,,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+fixed,exact,,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+fixed,exact,,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+fixed,exact,,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+fixed,exact,,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+fixed,exact,,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+fixed,exact,,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+fixed,exact,,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+fixed,exact,,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+fixed,exact,,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+fixed,exact,,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+fixed,exact,,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+fixed,exact,,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+fixed,exact,,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+fixed,exact,,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+fixed,exact,,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+fixed,hybrid,,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,hybrid,,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+fixed,hybrid,,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+fixed,hybrid,,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]",null,review
+fixed,hybrid,,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]",null,review
+fixed,hybrid,,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]",null,review
+fixed,hybrid,,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+fixed,hybrid,,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,hybrid,,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,hybrid,,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+fixed,hybrid,,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+fixed,hybrid,,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+fixed,hybrid,,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,hybrid,,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+fixed,hybrid,,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+fixed,hybrid,,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]","[3, 5, 2]",correct
+fixed,hybrid,,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,hybrid,,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,hybrid,,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+fixed,hybrid,,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+fixed,hybrid,,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,hybrid,,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+fixed,hybrid,,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+fixed,hybrid,,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+fixed,hybrid,,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+fixed,hybrid,,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+fixed,hybrid,,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+fixed,hybrid,,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]","[3, 2, 4]",correct
+fixed,hybrid,,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]","[2, 3, 1]",correct
+fixed,hybrid,,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]","[2, 1, 3]",correct
+fixed,hybrid,,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+fixed,hybrid,,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+fixed,hybrid,,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+fixed,hybrid,,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+fixed,hybrid,,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+fixed,hybrid,,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+fixed,hybrid,,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+fixed,hybrid,,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+fixed,hybrid,,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+fixed,hybrid,,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+fixed,hybrid,,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+fixed,hybrid,,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+fixed,hybrid,,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+fixed,hybrid,,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+fixed,hybrid,,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+fixed,hybrid,,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+fixed,hybrid,,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+fixed,hybrid,,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+fixed,hybrid,,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+fixed,hybrid,,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+fixed,hybrid,,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+fixed,hybrid,,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+fixed,hybrid,,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+fixed,hybrid,,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+fixed,hybrid,,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+fixed,hybrid,,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+fixed,hybrid,,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+fixed,hybrid,,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+fixed,hybrid,,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+fixed,hybrid,,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+fixed,hybrid,,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+fixed,hybrid,,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+fixed,hybrid,,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+fixed,hybrid,,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+fixed,hybrid,,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+fixed,hybrid,,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+fixed,hybrid,,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+fixed,hybrid,,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+fixed,hybrid,,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+fixed,hybrid,,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]","[1, 2, 3]",correct
+fixed,hybrid,,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]","[4, 3, 2]",correct
+fixed,hybrid,,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]","[4, 1, 2]",correct
+fixed,hybrid,,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+fixed,hybrid,,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+fixed,hybrid,,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+fixed,hybrid,,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+fixed,hybrid,,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+fixed,hybrid,,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+fixed,hybrid,,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+fixed,hybrid,,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+fixed,hybrid,,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+fixed,hybrid,,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+fixed,hybrid,,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+fixed,hybrid,,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+fixed,hybrid,,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+fixed,hybrid,,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+fixed,hybrid,,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+fixed,hybrid,,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+fixed,hybrid,,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+fixed,hybrid,,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+fixed,hybrid,,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,"[3, 2, 1]",wrong
+fixed,hybrid,,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,"[2, 3, 4]",wrong
+fixed,hybrid,,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,"[2, 1, 4]",wrong
+fixed,hybrid,,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+fixed,hybrid,,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+fixed,hybrid,,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,frozen,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,frozen,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,frozen,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,frozen,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,frozen,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,frozen,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,frozen,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,frozen,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,frozen,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]",null,review
+dev,frozen,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]",null,review
+dev,frozen,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]",null,review
+dev,frozen,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,frozen,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,frozen,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,frozen,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,frozen,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,frozen,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,frozen,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+dev,frozen,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+dev,frozen,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+dev,frozen,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+dev,frozen,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+dev,frozen,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+dev,frozen,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,frozen,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,frozen,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,frozen,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,frozen,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,frozen,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,frozen,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,frozen,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,frozen,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,frozen,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+dev,frozen,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+dev,frozen,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+dev,frozen,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,frozen,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,frozen,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,frozen,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,frozen,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,frozen,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,frozen,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,frozen,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,frozen,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,frozen,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,frozen,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,frozen,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,frozen,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,frozen,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,frozen,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+dev,frozen,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+dev,frozen,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+dev,frozen,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,frozen,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,frozen,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,frozen,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,frozen,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,frozen,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,frozen,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,frozen,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,frozen,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,frozen,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,frozen,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,frozen,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,frozen,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,frozen,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,frozen,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,frozen,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,frozen,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,frozen,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,frozen,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,frozen,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,frozen,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,frozen,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,frozen,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,frozen,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,frozen,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,frozen,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,frozen,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,frozen,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,frozen,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,frozen,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,frozen,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,frozen,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,frozen,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,frozen,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,frozen,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,frozen,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,frozen,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,frozen,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,frozen,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,frozen,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,frozen,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,frozen,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,frozen,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,frozen,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,frozen,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,frozen,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,frozen,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,frozen,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,frozen,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,frozen,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,frozen,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,frozen,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,frozen,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,frozen,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,frozen,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,frozen,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,frozen,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,frozen,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,frozen,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+shared,frozen,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+shared,frozen,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+shared,frozen,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+shared,frozen,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+shared,frozen,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+shared,frozen,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,frozen,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,frozen,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,frozen,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,frozen,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,frozen,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,frozen,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,frozen,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,frozen,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,frozen,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,frozen,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,frozen,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,frozen,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,frozen,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,frozen,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,frozen,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,frozen,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,frozen,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+shared,frozen,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+shared,frozen,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+shared,frozen,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,frozen,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,frozen,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,frozen,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,frozen,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,frozen,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+shared,frozen,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+shared,frozen,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+shared,frozen,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,frozen,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,frozen,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,frozen,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,frozen,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,frozen,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,frozen,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,frozen,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,frozen,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,frozen,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,frozen,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,frozen,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]","[1, 2, 3]",correct
+shared,frozen,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]","[4, 3, 2]",correct
+shared,frozen,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,frozen,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,frozen,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,frozen,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,frozen,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,frozen,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,frozen,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,frozen,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,frozen,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,frozen,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,frozen,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,frozen,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,frozen,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,frozen,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,frozen,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,frozen,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,frozen,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,frozen,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,frozen,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,frozen,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,frozen,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,frozen,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,frozen,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,frozen,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,full,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,full,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,full,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,full,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,full,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,full,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,full,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,full,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,full,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,full,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,full,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,full,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,full,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,full,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,full,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,full,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,full,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,full,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,full,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,full,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,full,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,full,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,full,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,full,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,full,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,full,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,full,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,full,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,full,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,full,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,full,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,full,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,full,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,full,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,full,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,full,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,full,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,full,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,full,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,full,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+dev,full,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+dev,full,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+dev,full,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,full,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,full,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,full,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,full,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,full,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,full,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,full,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,full,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,full,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,full,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,full,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,full,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,full,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,full,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,full,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,full,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,full,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,full,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,full,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,full,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,full,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,full,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,full,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,full,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,full,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,full,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,full,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,full,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,full,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,full,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,full,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,full,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,full,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,full,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,full,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,full,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,full,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,full,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,full,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,full,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,full,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,full,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,full,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,full,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,full,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,full,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,full,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,full,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,full,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,full,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,full,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,full,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,full,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,full,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,full,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,full,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,full,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,full,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,full,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,full,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,full,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,full,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,full,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,full,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,full,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,full,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,full,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,full,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,full,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,full,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,full,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,full,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,full,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,full,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,full,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,full,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,full,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,full,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,full,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,full,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,full,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,full,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,full,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,full,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,full,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,full,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,full,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,full,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,full,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,full,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,full,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,full,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,full,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,full,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,full,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,full,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,full,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,full,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,full,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,full,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,full,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,full,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,full,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,full,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,full,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,full,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,full,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,full,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,full,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,full,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,full,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,full,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,full,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,lora,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,lora,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,lora,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,lora,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,lora,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,lora,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,lora,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,lora,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,lora,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,lora,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,lora,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,lora,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,lora,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,lora,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,lora,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+dev,lora,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+dev,lora,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+dev,lora,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,lora,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,lora,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,lora,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,lora,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,lora,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,lora,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,lora,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,lora,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,lora,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,lora,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,lora,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,lora,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,lora,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,lora,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,lora,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,lora,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,lora,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+dev,lora,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+dev,lora,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+dev,lora,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+dev,lora,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+dev,lora,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,lora,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,lora,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,lora,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+dev,lora,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+dev,lora,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+dev,lora,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+dev,lora,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+dev,lora,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,lora,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,lora,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,lora,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,lora,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,lora,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,lora,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,lora,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,lora,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,lora,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,lora,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,lora,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]","[1, 2, 3]",correct
+dev,lora,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]","[4, 3, 2]",correct
+dev,lora,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,lora,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,lora,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,lora,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,"[3, 1, 2]",wrong
+dev,lora,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,"[2, 4, 3]",wrong
+dev,lora,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,"[2, 4, 1]",wrong
+dev,lora,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,lora,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,lora,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,lora,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,lora,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,lora,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,lora,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,lora,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,lora,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,lora,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,lora,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,lora,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,lora,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,lora,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,lora,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,lora,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,lora,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,lora,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,lora,17,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,17,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,lora,17,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,lora,17,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,lora,17,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,lora,17,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,lora,17,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,lora,17,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,lora,17,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,17,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,17,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,lora,17,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,17,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,lora,17,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,lora,17,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,lora,17,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,lora,17,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,lora,17,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,lora,17,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+shared,lora,17,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+shared,lora,17,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+shared,lora,17,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,lora,17,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,lora,17,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,lora,17,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,17,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,17,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,17,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,lora,17,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,lora,17,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,lora,17,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,lora,17,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,lora,17,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,lora,17,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,17,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,17,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,17,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,lora,17,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,lora,17,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,lora,17,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,lora,17,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,lora,17,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,17,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,lora,17,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,lora,17,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,lora,17,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,17,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,17,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,17,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,lora,17,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,lora,17,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,lora,17,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,lora,17,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,lora,17,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,17,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,lora,17,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,17,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,17,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,lora,17,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,lora,17,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,17,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,lora,17,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,lora,17,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,lora,17,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,lora,17,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,lora,17,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,lora,17,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,lora,17,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,lora,17,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,lora,17,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,lora,17,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,lora,17,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,lora,17,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,lora,17,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,lora,17,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,lora,17,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,lora,17,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,lora,17,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,lora,17,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,lora,17,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,lora,17,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,lora,17,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,lora,17,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,lora,17,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,lora,17,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,lora,17,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,lora,17,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,lora,17,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,lora,17,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,lora,17,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,lora,17,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,lora,17,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,lora,17,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,lora,17,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,lora,17,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,lora,17,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,frozen,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,frozen,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,frozen,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,frozen,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]",null,review
+dev,frozen,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]",null,review
+dev,frozen,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]",null,review
+dev,frozen,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,frozen,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,frozen,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]",null,review
+dev,frozen,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]",null,review
+dev,frozen,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]",null,review
+dev,frozen,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,frozen,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,frozen,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,frozen,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,frozen,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,frozen,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,frozen,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+dev,frozen,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+dev,frozen,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+dev,frozen,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+dev,frozen,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+dev,frozen,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+dev,frozen,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,frozen,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,frozen,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,frozen,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,frozen,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,frozen,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,frozen,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,frozen,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,frozen,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,frozen,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,frozen,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,frozen,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,frozen,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,frozen,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,frozen,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,frozen,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,frozen,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,frozen,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,frozen,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,frozen,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,frozen,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,frozen,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,frozen,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,frozen,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,frozen,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,frozen,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,frozen,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+dev,frozen,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+dev,frozen,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+dev,frozen,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,frozen,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,frozen,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,frozen,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,frozen,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,frozen,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,frozen,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,frozen,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,frozen,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,frozen,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,frozen,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,frozen,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,frozen,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,frozen,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,frozen,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,frozen,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,frozen,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,frozen,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,frozen,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,frozen,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,frozen,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,frozen,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,frozen,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,frozen,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,frozen,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,frozen,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,frozen,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,frozen,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,frozen,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,frozen,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,frozen,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,frozen,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,frozen,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,frozen,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,frozen,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,frozen,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,frozen,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,"[3, 2, 4]",wrong
+dev,frozen,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,"[2, 3, 1]",wrong
+dev,frozen,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,"[2, 1, 3]",wrong
+dev,frozen,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,frozen,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,frozen,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,frozen,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,frozen,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,frozen,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,frozen,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]",null,review
+shared,frozen,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]",null,review
+shared,frozen,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]",null,review
+shared,frozen,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,frozen,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,frozen,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]",null,review
+shared,frozen,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]",null,review
+shared,frozen,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]",null,review
+shared,frozen,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,frozen,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,frozen,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,frozen,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,frozen,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,frozen,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,frozen,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+shared,frozen,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+shared,frozen,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+shared,frozen,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+shared,frozen,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+shared,frozen,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+shared,frozen,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,frozen,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,frozen,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,frozen,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,frozen,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,frozen,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,frozen,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,frozen,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,frozen,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,frozen,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,frozen,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,frozen,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,frozen,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,frozen,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,frozen,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,frozen,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,frozen,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,frozen,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+shared,frozen,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+shared,frozen,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+shared,frozen,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,frozen,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,frozen,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,frozen,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,frozen,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,frozen,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+shared,frozen,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+shared,frozen,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+shared,frozen,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,frozen,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,frozen,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,frozen,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,frozen,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,frozen,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,frozen,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,frozen,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,frozen,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,frozen,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,frozen,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,frozen,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,frozen,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,frozen,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,frozen,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,frozen,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,frozen,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,frozen,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,frozen,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,frozen,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,frozen,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,frozen,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,frozen,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,frozen,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,frozen,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,frozen,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,frozen,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,frozen,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,frozen,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,frozen,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,frozen,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,frozen,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,frozen,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,"[3, 2, 4]",wrong
+shared,frozen,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,"[2, 3, 1]",wrong
+shared,frozen,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,"[2, 1, 3]",wrong
+shared,frozen,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,frozen,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,frozen,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,full,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,full,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,full,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,full,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,full,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,full,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,full,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,full,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,full,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,full,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,full,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,full,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,full,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,full,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,full,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,full,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,full,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,full,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,full,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,full,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,full,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,full,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,full,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,full,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,full,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,full,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,full,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,full,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,full,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,full,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,full,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,full,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,full,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,full,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,full,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,full,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,full,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,full,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,full,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,full,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+dev,full,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+dev,full,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+dev,full,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,full,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,full,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,full,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,full,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,full,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,full,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,full,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,full,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,full,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,full,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,full,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,full,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,full,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,full,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,full,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,full,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,full,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,full,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,full,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,full,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,full,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,full,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,full,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,full,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,full,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,full,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,full,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,full,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,full,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,full,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,full,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,full,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,full,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,full,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,full,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,full,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,full,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,full,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,full,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,full,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,full,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,full,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,full,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,full,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,full,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,full,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,full,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,full,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,full,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,full,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,full,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,full,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,full,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,full,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,full,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,full,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,full,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,full,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,full,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,full,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,full,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,full,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,full,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,full,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,full,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,full,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,full,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,full,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,full,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,full,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,full,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,full,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,full,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,full,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,full,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,full,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,full,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,full,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,full,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,full,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,full,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,full,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,full,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,full,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,full,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,full,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,full,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,full,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,full,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,full,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,full,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,full,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,full,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,full,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,full,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,full,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,full,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,full,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,full,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,full,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,full,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,full,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,full,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,full,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,full,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,full,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,full,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,full,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,full,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,full,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,lora,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,lora,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,lora,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,lora,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,lora,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,lora,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,lora,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,lora,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,lora,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+dev,lora,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+dev,lora,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+dev,lora,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,lora,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,lora,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,lora,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+dev,lora,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+dev,lora,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+dev,lora,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,lora,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,lora,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,lora,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,lora,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,lora,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,lora,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,lora,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,lora,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,lora,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,lora,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+dev,lora,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+dev,lora,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+dev,lora,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,lora,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,lora,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,lora,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,lora,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,lora,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,lora,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,lora,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,lora,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,lora,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,lora,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,lora,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,lora,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,lora,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,lora,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+dev,lora,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+dev,lora,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,lora,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,lora,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,lora,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,lora,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,lora,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,lora,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,lora,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,lora,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,lora,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,lora,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,lora,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,lora,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,lora,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,lora,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,lora,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,lora,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,lora,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,lora,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,lora,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,lora,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,lora,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,lora,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,lora,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,lora,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,lora,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,lora,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,lora,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,lora,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,lora,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,lora,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,lora,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,lora,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,lora,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,lora,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,lora,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,lora,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,lora,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,lora,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,lora,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,lora,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,lora,41,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,41,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,lora,41,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,lora,41,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,lora,41,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,lora,41,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,lora,41,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,lora,41,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,lora,41,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,41,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,41,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,lora,41,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,41,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+shared,lora,41,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+shared,lora,41,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+shared,lora,41,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,lora,41,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,lora,41,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,lora,41,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+shared,lora,41,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+shared,lora,41,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+shared,lora,41,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,lora,41,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,lora,41,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,lora,41,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,41,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,41,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,41,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,lora,41,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,lora,41,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,lora,41,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,lora,41,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,lora,41,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,lora,41,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,41,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,41,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,41,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,lora,41,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,lora,41,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,lora,41,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,lora,41,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,lora,41,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,41,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,lora,41,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,lora,41,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,lora,41,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,41,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,41,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,41,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,lora,41,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,lora,41,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,lora,41,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,lora,41,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,lora,41,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,41,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,lora,41,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,41,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,41,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,lora,41,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,lora,41,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,41,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,lora,41,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,lora,41,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,lora,41,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,lora,41,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,lora,41,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,lora,41,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,lora,41,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,lora,41,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,lora,41,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,lora,41,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,lora,41,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,lora,41,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,lora,41,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,lora,41,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,lora,41,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,lora,41,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,lora,41,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,lora,41,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,lora,41,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,lora,41,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,lora,41,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,lora,41,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,lora,41,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,lora,41,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,lora,41,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,lora,41,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,lora,41,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,lora,41,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,lora,41,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,lora,41,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,lora,41,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,lora,41,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,lora,41,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,lora,41,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,lora,41,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,frozen,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,frozen,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,frozen,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,frozen,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,frozen,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,frozen,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,frozen,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,frozen,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,frozen,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]",null,review
+dev,frozen,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]",null,review
+dev,frozen,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]",null,review
+dev,frozen,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,frozen,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,frozen,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,frozen,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,frozen,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,frozen,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,frozen,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+dev,frozen,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+dev,frozen,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+dev,frozen,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+dev,frozen,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+dev,frozen,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+dev,frozen,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,frozen,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,frozen,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,frozen,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,frozen,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,frozen,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,frozen,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,frozen,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,frozen,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,frozen,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]",null,review
+dev,frozen,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]",null,review
+dev,frozen,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]",null,review
+dev,frozen,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,frozen,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,frozen,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,frozen,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,frozen,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,frozen,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,frozen,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,frozen,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,frozen,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,frozen,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,frozen,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,frozen,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,frozen,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,frozen,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,frozen,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,frozen,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+dev,frozen,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+dev,frozen,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+dev,frozen,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,frozen,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,frozen,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,frozen,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,frozen,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,frozen,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,frozen,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,frozen,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,frozen,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,frozen,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,frozen,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,frozen,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,frozen,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,frozen,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,frozen,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,frozen,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,frozen,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,frozen,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,frozen,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,frozen,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,frozen,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,frozen,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,frozen,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,frozen,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,frozen,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,frozen,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,frozen,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,frozen,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,frozen,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,frozen,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,frozen,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,frozen,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,frozen,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,frozen,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,frozen,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,frozen,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,frozen,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,frozen,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,frozen,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,frozen,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,frozen,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,frozen,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,frozen,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,frozen,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,frozen,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,frozen,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,frozen,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,frozen,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,frozen,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,frozen,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,frozen,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,frozen,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,frozen,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]","[3, 2, 1]",correct
+shared,frozen,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]","[3, 4, 5]",correct
+shared,frozen,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]","[2, 1, 5]",correct
+shared,frozen,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,frozen,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,frozen,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,frozen,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]",null,review
+shared,frozen,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]",null,review
+shared,frozen,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]",null,review
+shared,frozen,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]",null,review
+shared,frozen,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]",null,review
+shared,frozen,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]",null,review
+shared,frozen,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,frozen,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,frozen,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,frozen,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,frozen,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+shared,frozen,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+shared,frozen,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+shared,frozen,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,frozen,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,frozen,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,frozen,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,frozen,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,frozen,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,frozen,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,frozen,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,frozen,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,frozen,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,frozen,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,frozen,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,frozen,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+shared,frozen,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+shared,frozen,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+shared,frozen,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,frozen,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,frozen,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,frozen,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,frozen,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,frozen,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,frozen,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+shared,frozen,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+shared,frozen,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+shared,frozen,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,frozen,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,frozen,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,frozen,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,frozen,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,frozen,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,frozen,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,frozen,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,frozen,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,frozen,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,frozen,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,frozen,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,frozen,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,frozen,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,frozen,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,frozen,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,frozen,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,frozen,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,frozen,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,frozen,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,frozen,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,frozen,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,frozen,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,frozen,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,frozen,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,frozen,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,frozen,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,frozen,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,frozen,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,frozen,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,frozen,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,frozen,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,frozen,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,frozen,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,"[3, 2, 4]",wrong
+shared,frozen,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,"[2, 3, 1]",wrong
+shared,frozen,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,"[2, 1, 3]",wrong
+shared,frozen,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,frozen,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,frozen,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,full,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,full,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,full,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,full,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,full,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,full,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,full,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,full,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,full,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,full,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,full,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,full,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,full,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,full,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,full,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+dev,full,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,full,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,full,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,full,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,full,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,full,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,full,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,full,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,full,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,full,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,full,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,full,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,full,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,full,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,full,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,full,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,full,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,full,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,full,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,full,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,full,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,full,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,full,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,full,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]",null,review
+dev,full,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]",null,review
+dev,full,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]",null,review
+dev,full,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+dev,full,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+dev,full,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+dev,full,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]",null,review
+dev,full,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]",null,review
+dev,full,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]",null,review
+dev,full,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,full,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,full,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,full,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,full,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,full,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,full,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,full,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,full,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,full,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,full,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,full,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,full,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,full,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,full,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,full,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,full,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,full,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,full,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,full,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,full,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,full,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,full,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,full,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,full,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,full,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,full,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,full,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,full,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,full,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,full,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,full,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,full,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,full,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,full,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,full,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,full,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,full,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,full,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,full,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,full,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,full,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,full,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,full,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,full,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,full,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,full,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,full,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,full,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,full,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,full,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,full,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,full,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,full,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,full,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,full,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,full,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+shared,full,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,full,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,full,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,full,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,full,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,full,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,full,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,full,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,full,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,full,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,full,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,full,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,full,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,full,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,full,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,full,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,full,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,full,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]","[2, 4, 3]",correct
+shared,full,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]","[3, 1, 2]",correct
+shared,full,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]","[1, 3, 2]",correct
+shared,full,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,full,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,full,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,full,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,full,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,full,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,full,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,full,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,full,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,full,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,full,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,full,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,full,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,full,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,full,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,full,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,full,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,full,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,full,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,full,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,full,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,full,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,full,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,full,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,full,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,full,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,full,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,full,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,full,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,full,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,full,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,full,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,full,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,full,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,full,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,full,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,full,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,full,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,full,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,full,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,full,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,full,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,full,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,full,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,full,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+dev,lora,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+dev,lora,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+dev,lora,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+dev,lora,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+dev,lora,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+dev,lora,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,lora,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+dev,lora,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+dev,lora,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+dev,lora,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+dev,lora,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+dev,lora,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+dev,lora,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+dev,lora,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+dev,lora,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+dev,lora,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+dev,lora,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+dev,lora,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+dev,lora,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+dev,lora,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+dev,lora,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+dev,lora,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+dev,lora,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+dev,lora,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+dev,lora,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]",null,review
+dev,lora,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]",null,review
+dev,lora,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]",null,review
+dev,lora,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+dev,lora,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+dev,lora,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+dev,lora,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+dev,lora,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+dev,lora,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+dev,lora,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+dev,lora,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+dev,lora,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]",null,review
+dev,lora,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]",null,review
+dev,lora,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]",null,review
+dev,lora,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+dev,lora,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+dev,lora,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+dev,lora,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]",null,review
+dev,lora,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]",null,review
+dev,lora,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]",null,review
+dev,lora,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+dev,lora,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+dev,lora,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+dev,lora,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]",null,review
+dev,lora,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]",null,review
+dev,lora,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]",null,review
+dev,lora,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+dev,lora,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+dev,lora,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+dev,lora,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+dev,lora,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+dev,lora,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+dev,lora,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+dev,lora,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+dev,lora,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+dev,lora,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+dev,lora,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+dev,lora,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+dev,lora,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+dev,lora,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+dev,lora,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+dev,lora,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+dev,lora,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+dev,lora,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+dev,lora,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+dev,lora,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+dev,lora,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+dev,lora,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+dev,lora,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+dev,lora,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+dev,lora,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+dev,lora,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+dev,lora,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+dev,lora,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+dev,lora,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+dev,lora,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+dev,lora,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+dev,lora,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+dev,lora,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+dev,lora,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+dev,lora,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+dev,lora,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+dev,lora,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+dev,lora,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+dev,lora,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
+shared,lora,83,T01-0,T01,退款金额 / 网点 / 交易编号 / 商品代码 / 实收金额,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,83,T01-1,T01,实收金额 / 商品代码 / 交易编号 / 网点 / 退款金额,"[3, 1, 5]","[3, 1, 5]",correct
+shared,lora,83,T01-2,T01,网点 / 交易编号 / 商品代码 / 实收金额 / 退款金额,"[2, 4, 5]","[2, 4, 5]",correct
+shared,lora,83,T02-0,T02,订单号 / 门店名称 / 已退金额 / 会员ID / 支付金额,"[1, 5, 3]","[1, 5, 3]",correct
+shared,lora,83,T02-1,T02,支付金额 / 会员ID / 已退金额 / 门店名称 / 订单号,"[5, 1, 3]","[5, 1, 3]",correct
+shared,lora,83,T02-2,T02,门店名称 / 已退金额 / 会员ID / 支付金额 / 订单号,"[5, 4, 2]","[5, 4, 2]",correct
+shared,lora,83,T03-0,T03,商品金额 / 实付金额 / 经办人 / 流水号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,lora,83,T03-1,T03,已退金额 / 流水号 / 经办人 / 实付金额 / 商品金额,"[2, 4, 1]","[2, 4, 1]",correct
+shared,lora,83,T03-2,T03,实付金额 / 经办人 / 流水号 / 已退金额 / 商品金额,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,83,T04-0,T04,Paid / Refunded / Product / Order ID / Shop,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,83,T04-1,T04,Shop / Order ID / Product / Refunded / Paid,"[2, 5, 4]","[2, 5, 4]",correct
+shared,lora,83,T04-2,T04,Refunded / Product / Order ID / Shop / Paid,"[3, 5, 1]","[3, 5, 1]",correct
+shared,lora,83,T05-0,T05,Refund / Amount Paid / Order_ID / Currency / Tax,"[3, 2, 1]",null,review
+shared,lora,83,T05-1,T05,Tax / Currency / Order_ID / Amount Paid / Refund,"[3, 4, 5]",null,review
+shared,lora,83,T05-2,T05,Amount Paid / Order_ID / Currency / Tax / Refund,"[2, 1, 5]",null,review
+shared,lora,83,T06-0,T06,预计实收金额 / 退款金额 / 订单号 / 申请退款金额 / 实收金额,"[3, 5, 2]",null,review
+shared,lora,83,T06-1,T06,实收金额 / 申请退款金额 / 订单号 / 退款金额 / 预计实收金额,"[3, 1, 4]",null,review
+shared,lora,83,T06-2,T06,退款金额 / 订单号 / 申请退款金额 / 实收金额 / 预计实收金额,"[2, 4, 1]",null,review
+shared,lora,83,T07-0,T07,主订单号 / 实付金额 / 预估实付金额 / 交易编号 / 已退金额,"[4, 2, 5]","[4, 2, 5]",correct
+shared,lora,83,T07-1,T07,已退金额 / 交易编号 / 预估实付金额 / 实付金额 / 主订单号,"[2, 4, 1]","[2, 4, 1]",correct
+shared,lora,83,T07-2,T07,实付金额 / 预估实付金额 / 交易编号 / 已退金额 / 主订单号,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,83,T08-0,T08,expected_paid / order_time / requested_refund / order_id / paid / refund,"[4, 5, 6]","[4, 5, 6]",correct
+shared,lora,83,T08-1,T08,refund / paid / order_id / requested_refund / order_time / expected_paid,"[3, 2, 1]","[3, 2, 1]",correct
+shared,lora,83,T08-2,T08,order_time / requested_refund / order_id / paid / refund / expected_paid,"[3, 4, 5]","[3, 4, 5]",correct
+shared,lora,83,T09-0,T09,商品型号 / 顾客实付总额 / 网店交易号 / 实退金额合计,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,83,T09-1,T09,实退金额合计 / 网店交易号 / 顾客实付总额 / 商品型号,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,83,T09-2,T09,顾客实付总额 / 网店交易号 / 实退金额合计 / 商品型号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,83,T10-0,T10,结算月 / 付款实收 / 客户订单编号 / 退回买家金额,"[3, 2, 4]",null,review
+shared,lora,83,T10-1,T10,退回买家金额 / 客户订单编号 / 付款实收 / 结算月,"[2, 3, 1]",null,review
+shared,lora,83,T10-2,T10,付款实收 / 客户订单编号 / 退回买家金额 / 结算月,"[2, 1, 3]",null,review
+shared,lora,83,T11-0,T11,票据日期 / 客户已付合计 / 柜台单号 / 实际返还货款,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,83,T11-1,T11,实际返还货款 / 柜台单号 / 客户已付合计 / 票据日期,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,83,T11-2,T11,客户已付合计 / 柜台单号 / 实际返还货款 / 票据日期,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,83,T12-0,T12,已收货款 / 支付流水编号 / 成功退款合计 / 店铺编号,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,83,T12-1,T12,店铺编号 / 成功退款合计 / 支付流水编号 / 已收货款,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,83,T12-2,T12,支付流水编号 / 成功退款合计 / 店铺编号 / 已收货款,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,83,T13-0,T13,完成退回货款 / 外卖订单号 / 买家付款金额 / 待付金额,"[2, 3, 1]",null,review
+shared,lora,83,T13-1,T13,待付金额 / 买家付款金额 / 外卖订单号 / 完成退回货款,"[3, 2, 4]",null,review
+shared,lora,83,T13-2,T13,外卖订单号 / 买家付款金额 / 待付金额 / 完成退回货款,"[1, 2, 4]",null,review
+shared,lora,83,T14-0,T14,订单实退合计 / 顾客实际付款 / 申请退款合计 / 订单ID,"[4, 2, 1]","[4, 2, 1]",correct
+shared,lora,83,T14-1,T14,订单ID / 申请退款合计 / 顾客实际付款 / 订单实退合计,"[1, 3, 4]","[1, 3, 4]",correct
+shared,lora,83,T14-2,T14,顾客实际付款 / 申请退款合计 / 订单ID / 订单实退合计,"[3, 1, 4]","[3, 1, 4]",correct
+shared,lora,83,T15-0,T15,电商交易单号 / 退款时间 / 券后价 / 实际退款合计 / 实际收款金额,"[1, 5, 4]","[1, 5, 4]",correct
+shared,lora,83,T15-1,T15,实际收款金额 / 实际退款合计 / 券后价 / 退款时间 / 电商交易单号,"[5, 1, 2]","[5, 1, 2]",correct
+shared,lora,83,T15-2,T15,退款时间 / 券后价 / 实际退款合计 / 实际收款金额 / 电商交易单号,"[5, 4, 3]","[5, 4, 3]",correct
+shared,lora,83,T16-0,T16,退款状态 / 退款到账金额 / 交易流水号 / 用户付款总额,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,83,T16-1,T16,用户付款总额 / 交易流水号 / 退款到账金额 / 退款状态,"[2, 1, 3]","[2, 1, 3]",correct
+shared,lora,83,T16-2,T16,退款到账金额 / 交易流水号 / 用户付款总额 / 退款状态,"[2, 3, 1]","[2, 3, 1]",correct
+shared,lora,83,T17-0,T17,Discount Total / Retail Order Number / Amount Refunded / Total Paid,"[2, 4, 3]",null,review
+shared,lora,83,T17-1,T17,Total Paid / Amount Refunded / Retail Order Number / Discount Total,"[3, 1, 2]",null,review
+shared,lora,83,T17-2,T17,Retail Order Number / Amount Refunded / Total Paid / Discount Total,"[1, 3, 2]",null,review
+shared,lora,83,T18-0,T18,Refunded Total / Gross / Payment Received Total / Merchant Order ID,"[4, 3, 1]","[4, 3, 1]",correct
+shared,lora,83,T18-1,T18,Merchant Order ID / Payment Received Total / Gross / Refunded Total,"[1, 2, 4]","[1, 2, 4]",correct
+shared,lora,83,T18-2,T18,Gross / Payment Received Total / Merchant Order ID / Refunded Total,"[3, 2, 4]","[3, 2, 4]",correct
+shared,lora,83,T19-0,T19,Buyer Paid / Product ID / Money Returned Total / Sales Ref,"[4, 1, 3]","[4, 1, 3]",correct
+shared,lora,83,T19-1,T19,Sales Ref / Money Returned Total / Product ID / Buyer Paid,"[1, 4, 2]","[1, 4, 2]",correct
+shared,lora,83,T19-2,T19,Product ID / Money Returned Total / Sales Ref / Buyer Paid,"[3, 4, 2]","[3, 4, 2]",correct
+shared,lora,83,T20-0,T20,Transaction ID / Paid Amount / Actual Refund / Pending Refund,"[1, 2, 3]","[1, 2, 3]",correct
+shared,lora,83,T20-1,T20,Pending Refund / Actual Refund / Paid Amount / Transaction ID,"[4, 3, 2]","[4, 3, 2]",correct
+shared,lora,83,T20-2,T20,Paid Amount / Actual Refund / Pending Refund / Transaction ID,"[4, 1, 2]","[4, 1, 2]",correct
+shared,lora,83,T21-0,T21,款项到账总计 / 下单日期 / 原路返款 / 客户交易凭证,"[4, 1, 3]",null,review
+shared,lora,83,T21-1,T21,客户交易凭证 / 原路返款 / 下单日期 / 款项到账总计,"[1, 4, 2]",null,review
+shared,lora,83,T21-2,T21,下单日期 / 原路返款 / 客户交易凭证 / 款项到账总计,"[3, 4, 2]",null,review
+shared,lora,83,T22-0,T22,业务单据ID / 折扣 / 消费者付款净额 / 买家获退货款,"[1, 3, 4]",null,review
+shared,lora,83,T22-1,T22,买家获退货款 / 消费者付款净额 / 折扣 / 业务单据ID,"[4, 2, 1]",null,review
+shared,lora,83,T22-2,T22,折扣 / 消费者付款净额 / 买家获退货款 / 业务单据ID,"[4, 2, 3]",null,review
+shared,lora,83,T23-0,T23,Purchase Code / Requested Refund / Funds Received / Amount Sent Back,"[1, 3, 4]",null,review
+shared,lora,83,T23-1,T23,Amount Sent Back / Funds Received / Requested Refund / Purchase Code,"[4, 2, 1]",null,review
+shared,lora,83,T23-2,T23,Requested Refund / Funds Received / Amount Sent Back / Purchase Code,"[4, 2, 3]",null,review
+shared,lora,83,T24-0,T24,平台订单编号 / 支付成功金额 / 实际退回金额 / 预计退回金额,"[1, 2, 3]",null,review
+shared,lora,83,T24-1,T24,预计退回金额 / 实际退回金额 / 支付成功金额 / 平台订单编号,"[4, 3, 2]",null,review
+shared,lora,83,T24-2,T24,支付成功金额 / 实际退回金额 / 预计退回金额 / 平台订单编号,"[4, 1, 2]",null,review
+shared,lora,83,T25-0,T25,退款单状态 / 订单号 / 实付金额 / 申请退款金额,null,null,review
+shared,lora,83,T25-1,T25,申请退款金额 / 实付金额 / 订单号 / 退款单状态,null,null,review
+shared,lora,83,T25-2,T25,订单号 / 实付金额 / 申请退款金额 / 退款单状态,null,null,review
+shared,lora,83,T26-0,T26,预计支付金额 / 已退金额 / 流水号 / 优惠总计,null,null,review
+shared,lora,83,T26-1,T26,优惠总计 / 流水号 / 已退金额 / 预计支付金额,null,null,review
+shared,lora,83,T26-2,T26,已退金额 / 流水号 / 优惠总计 / 预计支付金额,null,null,review
+shared,lora,83,T27-0,T27,退款金额 / 交易编号 / 交易日期 / 退款金额 / 实收金额,null,null,review
+shared,lora,83,T27-1,T27,实收金额 / 退款金额 / 交易日期 / 交易编号 / 退款金额,null,null,review
+shared,lora,83,T27-2,T27,交易编号 / 交易日期 / 退款金额 / 实收金额 / 退款金额,null,null,review
+shared,lora,83,T28-0,T28,Order ID / Refund / Category / Refund / Paid,null,null,review
+shared,lora,83,T28-1,T28,Paid / Refund / Category / Refund / Order ID,null,null,review
+shared,lora,83,T28-2,T28,Refund / Category / Refund / Paid / Order ID,null,null,review
+shared,lora,83,T29-0,T29,订单号 / 发货地 / 流水号 / 实付金额 / 已退金额,null,null,review
+shared,lora,83,T29-1,T29,已退金额 / 实付金额 / 流水号 / 发货地 / 订单号,null,null,review
+shared,lora,83,T29-2,T29,发货地 / 流水号 / 实付金额 / 已退金额 / 订单号,null,null,review
+shared,lora,83,T30-0,T30,支付流水号 / 退款进度 / 实付合计 / 退款申请总额,null,null,review
+shared,lora,83,T30-1,T30,退款申请总额 / 实付合计 / 退款进度 / 支付流水号,null,null,review
+shared,lora,83,T30-2,T30,退款进度 / 实付合计 / 退款申请总额 / 支付流水号,null,null,review
+shared,lora,83,T31-0,T31,冻结退款金额 / 支付金额 / 交易编号 / 待审批款项,null,null,review
+shared,lora,83,T31-1,T31,待审批款项 / 交易编号 / 支付金额 / 冻结退款金额,null,null,review
+shared,lora,83,T31-2,T31,支付金额 / 交易编号 / 待审批款项 / 冻结退款金额,null,null,review
+shared,lora,83,T32-0,T32,Paid / Order ID / Refund Estimate / Item Cost,null,null,review
+shared,lora,83,T32-1,T32,Item Cost / Refund Estimate / Order ID / Paid,null,null,review
+shared,lora,83,T32-2,T32,Order ID / Refund Estimate / Item Cost / Paid,null,null,review
