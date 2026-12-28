@@ -1,0 +1,73 @@
+# One line per template. First 3 positions are the intended fields or "-" for absent. Extra target marked with an integer and a colon makes that role ambiguous.
+[train]
+订单号|实付金额|退款金额|应收总额|门店编号
+流水号|实收金额|已退金额|创建时间|客户昵称
+交易编号|支付金额|退款金额|商品数|订单状态
+Order ID|Paid|Refund|SKU|Coupon
+Order_ID|Amount Paid|Refunded|Discount|Buyer
+商户交易号|买家已付|已退货款|申请退款额|发货日期
+商城单号|客户付款合计|实际返还金额|原订单号|商品小计
+销售单号|订单到账款|退给买家的金额|退款状态
+交易参考号|本次实收|退款成功合计|预计退款金额
+收银流水号|收款总额|完成退回金额|门店|收款时间
+支付订单号|顾客实付|实退货款|退款申请金额|积分
+网购单据号|实际支付款|实退合计|抵用券
+Sale ID|Payment Received|Refund Issued|Order Date
+Transaction No|Customer Paid|Money Returned|Gross Amount|Customer
+Order Number|Paid Total|Refund Total|Refund Requested
+Purchase Ref|Amount Collected|Refund Settled|Shipping
+订单编号|用户实付金额|实际退款|计划退款金额|退款原因
+平台单号|已付货款|货款退回|退款笔数
+电商流水|已收金额|退还金额|交易渠道|优惠金额
+订单号|支付金额|-|申请退款金额|退款状态
+流水号|-|已退金额|应付金额|购买时间
+交易编号|实收金额|退款金额|2:退款金额|商品
+Order ID|Paid|-|Pending Refund|Status
+订单号|顾客付款|退款金额|1:顾客付款|来源
+[dev]
+交易编号|支付金额|已退金额|买家备注|子商品
+Order ID|Amount Paid|Refund|Customer ID|Subtotal
+客户订单号|订单实付合计|实退总额|币种
+网店单号|本次收款总额|买家已退货款|门店
+收银交易号|顾客付款合计|实际退回货款|订单日期
+Sale Number|Payment Total|Refund Issued Amount|Requested Refund
+平台订单号|用户实际支付|已完成退款金额|预计退款|申请单号
+交易单号|买家已支付|成功退回金额|退款申请额度
+订单号|实付金额|-|申请退款金额|审核状态|款项类型
+交易编号|支付金额|已退金额|2:已退金额|退回渠道
+Order ID|-|Refund|Expected Paid|Item
+流水号|顾客实付|-|待确认退款总额|渠道
+[test]
+交易编号|实收金额|退款金额|网点|商品代码
+订单号|支付金额|已退金额|会员ID|门店名称
+流水号|实付金额|已退金额|经办人|商品金额
+Order ID|Paid|Refunded|Shop|Product
+Order_ID|Amount Paid|Refund|Tax|Currency
+订单号|实收金额|退款金额|预计实收金额|申请退款金额
+交易编号|实付金额|已退金额|主订单号|预估实付金额
+order_id|paid|refund|expected_paid|requested_refund|order_time
+网店交易号|顾客实付总额|实退金额合计|商品型号
+客户订单编号|付款实收|退回买家金额|结算月
+柜台单号|客户已付合计|实际返还货款|票据日期
+支付流水编号|已收货款|成功退款合计|店铺编号
+外卖订单号|买家付款金额|完成退回货款|待付金额
+订单ID|顾客实际付款|订单实退合计|申请退款合计
+电商交易单号|实际收款金额|实际退款合计|券后价|退款时间
+交易流水号|用户付款总额|退款到账金额|退款状态
+Retail Order Number|Total Paid|Amount Refunded|Discount Total
+Merchant Order ID|Payment Received Total|Refunded Total|Gross
+Sales Ref|Buyer Paid|Money Returned Total|Product ID
+Transaction ID|Paid Amount|Actual Refund|Pending Refund
+客户交易凭证|款项到账总计|原路返款|下单日期
+业务单据ID|消费者付款净额|买家获退货款|折扣
+Purchase Code|Funds Received|Amount Sent Back|Requested Refund
+平台订单编号|支付成功金额|实际退回金额|预计退回金额
+订单号|实付金额|-|申请退款金额|退款单状态
+流水号|-|已退金额|预计支付金额|优惠总计
+交易编号|实收金额|退款金额|2:退款金额|交易日期
+Order ID|Paid|Refund|2:Refund|Category
+订单号|实付金额|已退金额|0:流水号|发货地
+支付流水号|实付合计|-|退款申请总额|退款进度
+交易编号|支付金额|-|冻结退款金额|待审批款项
+Order ID|Paid|-|Refund Estimate|Item Cost
+
