@@ -1,0 +1,222 @@
+{
+ "C01": {
+  "family": "P6",
+  "kind": "pair",
+  "gold": [
+   3,
+   5,
+   1
+  ]
+ },
+ "C02": {
+  "family": "C3",
+  "kind": "clear",
+  "gold": [
+   6,
+   5,
+   4
+  ]
+ },
+ "C03": {
+  "family": "P8",
+  "kind": "pair",
+  "gold": [
+   5,
+   1,
+   4
+  ]
+ },
+ "C04": {
+  "family": "A3",
+  "kind": "ambiguous",
+  "gold": null
+ },
+ "C05": {
+  "family": "M3",
+  "kind": "missing",
+  "gold": null
+ },
+ "C06": {
+  "family": "M4",
+  "kind": "missing",
+  "gold": null
+ },
+ "C07": {
+  "family": "C2",
+  "kind": "clear",
+  "gold": [
+   1,
+   5,
+   6
+  ]
+ },
+ "C08": {
+  "family": "C4",
+  "kind": "clear",
+  "gold": [
+   6,
+   5,
+   4
+  ]
+ },
+ "C09": {
+  "family": "P7",
+  "kind": "pair",
+  "gold": [
+   5,
+   3,
+   6
+  ]
+ },
+ "C10": {
+  "family": "P5",
+  "kind": "pair",
+  "gold": [
+   4,
+   3,
+   5
+  ]
+ },
+ "C11": {
+  "family": "P5",
+  "kind": "pair",
+  "gold": [
+   4,
+   3,
+   6
+  ]
+ },
+ "C12": {
+  "family": "P3",
+  "kind": "pair",
+  "gold": [
+   2,
+   5,
+   6
+  ]
+ },
+ "C13": {
+  "family": "P2",
+  "kind": "pair",
+  "gold": [
+   3,
+   6,
+   2
+  ]
+ },
+ "C14": {
+  "family": "P2",
+  "kind": "pair",
+  "gold": [
+   3,
+   6,
+   1
+  ]
+ },
+ "C15": {
+  "family": "M2",
+  "kind": "missing",
+  "gold": null
+ },
+ "C16": {
+  "family": "P8",
+  "kind": "pair",
+  "gold": [
+   5,
+   1,
+   3
+  ]
+ },
+ "C17": {
+  "family": "P1",
+  "kind": "pair",
+  "gold": [
+   5,
+   1,
+   2
+  ]
+ },
+ "C18": {
+  "family": "P3",
+  "kind": "pair",
+  "gold": [
+   2,
+   5,
+   1
+  ]
+ },
+ "C19": {
+  "family": "P4",
+  "kind": "pair",
+  "gold": [
+   3,
+   6,
+   1
+  ]
+ },
+ "C20": {
+  "family": "A2",
+  "kind": "ambiguous",
+  "gold": null
+ },
+ "C21": {
+  "family": "A1",
+  "kind": "ambiguous",
+  "gold": null
+ },
+ "C22": {
+  "family": "P7",
+  "kind": "pair",
+  "gold": [
+   5,
+   3,
+   4
+  ]
+ },
+ "C23": {
+  "family": "P1",
+  "kind": "pair",
+  "gold": [
+   5,
+   1,
+   4
+  ]
+ },
+ "C24": {
+  "family": "C1",
+  "kind": "clear",
+  "gold": [
+   2,
+   6,
+   5
+  ]
+ },
+ "C25": {
+  "family": "P6",
+  "kind": "pair",
+  "gold": [
+   3,
+   5,
+   6
+  ]
+ },
+ "C26": {
+  "family": "M1",
+  "kind": "missing",
+  "gold": null
+ },
+ "C27": {
+  "family": "A4",
+  "kind": "ambiguous",
+  "gold": null
+ },
+ "C28": {
+  "family": "P4",
+  "kind": "pair",
+  "gold": [
+   3,
+   6,
+   2
+  ]
+ }
+}
