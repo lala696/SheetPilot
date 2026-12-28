@@ -1,0 +1,8824 @@
+[
+ {
+  "mode": "blind",
+  "seed": 17,
+  "epoch": 78,
+  "loss": 0.32733027858984526,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 0,
+   "wrong": 0,
+   "review": 144,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 72
+  }
+ },
+ {
+  "mode": "blind",
+  "seed": 41,
+  "epoch": 71,
+  "loss": 0.3267497912562373,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 0,
+   "wrong": 0,
+   "review": 144,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 72
+  }
+ },
+ {
+  "mode": "blind",
+  "seed": 83,
+  "epoch": 63,
+  "loss": 0.327020219698539,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 0,
+   "wrong": 0,
+   "review": 144,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 72
+  }
+ },
+ {
+  "mode": "ratio",
+  "seed": 17,
+  "epoch": 79,
+  "loss": 0.017662097209893493,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 36,
+   "wrong": 1,
+   "review": 107,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 1,
+   "solvableMiss": 36
+  }
+ },
+ {
+  "mode": "ratio",
+  "seed": 41,
+  "epoch": 79,
+  "loss": 0.02111961641385119,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 34,
+   "wrong": 1,
+   "review": 109,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 1,
+   "solvableMiss": 38
+  }
+ },
+ {
+  "mode": "ratio",
+  "seed": 83,
+  "epoch": 80,
+  "loss": 0.020736355836144055,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 36,
+   "wrong": 1,
+   "review": 107,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 1,
+   "solvableMiss": 36
+  }
+ },
+ {
+  "mode": "flag",
+  "seed": 17,
+  "epoch": 80,
+  "loss": 0.001238277578071299,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     7,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 72,
+   "wrong": 0,
+   "review": 72,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 0
+  }
+ },
+ {
+  "mode": "flag",
+  "seed": 41,
+  "epoch": 80,
+  "loss": 0.0010003858869491917,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     7,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 72,
+   "wrong": 0,
+   "review": 72,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 0
+  }
+ },
+ {
+  "mode": "flag",
+  "seed": 83,
+  "epoch": 80,
+  "loss": 0.0008253000266663093,
+  "rows": [
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     7,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     3
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     2
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "invalid": false,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "invalid": false,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "invalid": false,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 72,
+   "wrong": 0,
+   "review": 72,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 0
+  }
+ },
+ {
+  "mode": "rule",
+  "seed": 0,
+  "rows": [
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     1,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     5,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     5
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     5
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     6
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     2
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     3,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     5,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     1
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     1,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     1,
+     6
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     1,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     4,
+     6,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     5,
+     7,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     5,
+     7,
+     6
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     7,
+     2,
+     5
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     5,
+     7
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     6,
+     4
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     6,
+     2,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     6,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     3
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     5
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     1,
+     3,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     5,
+     4
+    ],
+    "checks": 3
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     7,
+     2
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     3,
+     6,
+     1
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     5,
+     2
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     4,
+     6,
+     1
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     2,
+     3,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     3,
+     4,
+     6
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   },
+   {
+    "choice": [
+     2,
+     3,
+     5
+    ],
+    "checks": 2
+   },
+   {
+    "choice": [
+     1,
+     2,
+     6
+    ],
+    "checks": 3
+   },
+   {
+    "choice": [
+     6,
+     3,
+     2
+    ],
+    "checks": 2
+   },
+   {
+    "choice": null,
+    "checks": 2
+   }
+  ],
+  "s": {
+   "correct": 72,
+   "wrong": 0,
+   "review": 72,
+   "invalid": 0,
+   "checks": 360,
+   "stressWrong": 0,
+   "normalWrong": 0,
+   "solvableMiss": 0
+  }
+ }
+]
