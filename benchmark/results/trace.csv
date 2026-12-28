@@ -1,0 +1,97 @@
+﻿id,category,strategy,result,reason,headers,prediction,gold
+T01-0,standard,substring,correct,通过,订单号 / 实付金额 / 退款金额,"(1, 2, 3)","(1, 2, 3)"
+T01-0,standard,exact,correct,通过,订单号 / 实付金额 / 退款金额,"(1, 2, 3)","(1, 2, 3)"
+T01-1,standard,substring,correct,通过,退款金额 / 实付金额 / 订单号,"(3, 2, 1)","(3, 2, 1)"
+T01-1,standard,exact,correct,通过,退款金额 / 实付金额 / 订单号,"(3, 2, 1)","(3, 2, 1)"
+T01-2,standard,substring,correct,通过,实付金额 / 退款金额 / 订单号,"(3, 1, 2)","(3, 1, 2)"
+T01-2,standard,exact,correct,通过,实付金额 / 退款金额 / 订单号,"(3, 1, 2)","(3, 1, 2)"
+T02-0,standard,substring,correct,通过,order_id / paid / refund,"(1, 2, 3)","(1, 2, 3)"
+T02-0,standard,exact,correct,通过,order_id / paid / refund,"(1, 2, 3)","(1, 2, 3)"
+T02-1,standard,substring,correct,通过,refund / paid / order_id,"(3, 2, 1)","(3, 2, 1)"
+T02-1,standard,exact,correct,通过,refund / paid / order_id,"(3, 2, 1)","(3, 2, 1)"
+T02-2,standard,substring,correct,通过,paid / refund / order_id,"(3, 1, 2)","(3, 1, 2)"
+T02-2,standard,exact,correct,通过,paid / refund / order_id,"(3, 1, 2)","(3, 1, 2)"
+T03-0,aliases,substring,correct,通过,交易编号 / 实收金额 / 已退金额,"(1, 2, 3)","(1, 2, 3)"
+T03-0,aliases,exact,correct,通过,交易编号 / 实收金额 / 已退金额,"(1, 2, 3)","(1, 2, 3)"
+T03-1,aliases,substring,correct,通过,已退金额 / 实收金额 / 交易编号,"(3, 2, 1)","(3, 2, 1)"
+T03-1,aliases,exact,correct,通过,已退金额 / 实收金额 / 交易编号,"(3, 2, 1)","(3, 2, 1)"
+T03-2,aliases,substring,correct,通过,实收金额 / 已退金额 / 交易编号,"(3, 1, 2)","(3, 1, 2)"
+T03-2,aliases,exact,correct,通过,实收金额 / 已退金额 / 交易编号,"(3, 1, 2)","(3, 1, 2)"
+T04-0,aliases,substring,correct,通过, 流水号  / 支 付 金 额 / 退款金额,"(1, 2, 3)","(1, 2, 3)"
+T04-0,aliases,exact,correct,通过, 流水号  / 支 付 金 额 / 退款金额,"(1, 2, 3)","(1, 2, 3)"
+T04-1,aliases,substring,correct,通过,退款金额 / 支 付 金 额 /  流水号 ,"(3, 2, 1)","(3, 2, 1)"
+T04-1,aliases,exact,correct,通过,退款金额 / 支 付 金 额 /  流水号 ,"(3, 2, 1)","(3, 2, 1)"
+T04-2,aliases,substring,correct,通过,支 付 金 额 / 退款金额 /  流水号 ,"(3, 1, 2)","(3, 1, 2)"
+T04-2,aliases,exact,correct,通过,支 付 金 额 / 退款金额 /  流水号 ,"(3, 1, 2)","(3, 1, 2)"
+T05-0,aliases,substring,correct,通过,Order ID / Amount Paid / Refunded,"(1, 2, 3)","(1, 2, 3)"
+T05-0,aliases,exact,correct,通过,Order ID / Amount Paid / Refunded,"(1, 2, 3)","(1, 2, 3)"
+T05-1,aliases,substring,correct,通过,Refunded / Amount Paid / Order ID,"(3, 2, 1)","(3, 2, 1)"
+T05-1,aliases,exact,correct,通过,Refunded / Amount Paid / Order ID,"(3, 2, 1)","(3, 2, 1)"
+T05-2,aliases,substring,correct,通过,Amount Paid / Refunded / Order ID,"(3, 1, 2)","(3, 1, 2)"
+T05-2,aliases,exact,correct,通过,Amount Paid / Refunded / Order ID,"(3, 1, 2)","(3, 1, 2)"
+T06-0,aliases,substring,review,未识别 paid,订单号 / 买家实际付款 / 已退给客户,None,"(1, 2, 3)"
+T06-0,aliases,exact,review,未识别 paid,订单号 / 买家实际付款 / 已退给客户,None,"(1, 2, 3)"
+T06-1,aliases,substring,review,未识别 paid,已退给客户 / 买家实际付款 / 订单号,None,"(3, 2, 1)"
+T06-1,aliases,exact,review,未识别 paid,已退给客户 / 买家实际付款 / 订单号,None,"(3, 2, 1)"
+T06-2,aliases,substring,review,未识别 paid,买家实际付款 / 已退给客户 / 订单号,None,"(3, 1, 2)"
+T06-2,aliases,exact,review,未识别 paid,买家实际付款 / 已退给客户 / 订单号,None,"(3, 1, 2)"
+T07-0,distractor,substring,wrong,通过,订单号 / 预计实付金额 / 实付金额 / 退款金额,"(1, 2, 4)","(1, 3, 4)"
+T07-0,distractor,exact,correct,通过,订单号 / 预计实付金额 / 实付金额 / 退款金额,"(1, 3, 4)","(1, 3, 4)"
+T07-1,distractor,substring,correct,通过,退款金额 / 实付金额 / 预计实付金额 / 订单号,"(4, 2, 1)","(4, 2, 1)"
+T07-1,distractor,exact,correct,通过,退款金额 / 实付金额 / 预计实付金额 / 订单号,"(4, 2, 1)","(4, 2, 1)"
+T07-2,distractor,substring,wrong,通过,预计实付金额 / 实付金额 / 退款金额 / 订单号,"(4, 1, 3)","(4, 2, 3)"
+T07-2,distractor,exact,correct,通过,预计实付金额 / 实付金额 / 退款金额 / 订单号,"(4, 2, 3)","(4, 2, 3)"
+T08-0,distractor,substring,wrong,通过,流水号 / 支付金额 / 申请退款金额 / 退款金额,"(1, 2, 3)","(1, 2, 4)"
+T08-0,distractor,exact,correct,通过,流水号 / 支付金额 / 申请退款金额 / 退款金额,"(1, 2, 4)","(1, 2, 4)"
+T08-1,distractor,substring,correct,通过,退款金额 / 申请退款金额 / 支付金额 / 流水号,"(4, 3, 1)","(4, 3, 1)"
+T08-1,distractor,exact,correct,通过,退款金额 / 申请退款金额 / 支付金额 / 流水号,"(4, 3, 1)","(4, 3, 1)"
+T08-2,distractor,substring,wrong,通过,支付金额 / 申请退款金额 / 退款金额 / 流水号,"(4, 1, 2)","(4, 1, 3)"
+T08-2,distractor,exact,correct,通过,支付金额 / 申请退款金额 / 退款金额 / 流水号,"(4, 1, 3)","(4, 1, 3)"
+T09-0,distractor,substring,wrong,通过,Order ID / expected_paid / paid / requested_refund / refund,"(1, 2, 4)","(1, 3, 5)"
+T09-0,distractor,exact,correct,通过,Order ID / expected_paid / paid / requested_refund / refund,"(1, 3, 5)","(1, 3, 5)"
+T09-1,distractor,substring,correct,通过,refund / requested_refund / paid / expected_paid / Order ID,"(5, 3, 1)","(5, 3, 1)"
+T09-1,distractor,exact,correct,通过,refund / requested_refund / paid / expected_paid / Order ID,"(5, 3, 1)","(5, 3, 1)"
+T09-2,distractor,substring,wrong,通过,expected_paid / paid / requested_refund / refund / Order ID,"(5, 1, 3)","(5, 2, 4)"
+T09-2,distractor,exact,correct,通过,expected_paid / paid / requested_refund / refund / Order ID,"(5, 2, 4)","(5, 2, 4)"
+T10-0,missing,substring,wrong,通过,订单号 / 实付金额 / 计划退款金额,"(1, 2, 3)",None
+T10-0,missing,exact,review,未识别 refund,订单号 / 实付金额 / 计划退款金额,None,None
+T10-1,missing,substring,wrong,通过,计划退款金额 / 实付金额 / 订单号,"(3, 2, 1)",None
+T10-1,missing,exact,review,未识别 refund,计划退款金额 / 实付金额 / 订单号,None,None
+T10-2,missing,substring,wrong,通过,实付金额 / 计划退款金额 / 订单号,"(3, 1, 2)",None
+T10-2,missing,exact,review,未识别 refund,实付金额 / 计划退款金额 / 订单号,None,None
+T11-0,missing,substring,review,未识别 paid,订单号 / 应收金额 / 已退金额,None,None
+T11-0,missing,exact,review,未识别 paid,订单号 / 应收金额 / 已退金额,None,None
+T11-1,missing,substring,review,未识别 paid,已退金额 / 应收金额 / 订单号,None,None
+T11-1,missing,exact,review,未识别 paid,已退金额 / 应收金额 / 订单号,None,None
+T11-2,missing,substring,review,未识别 paid,应收金额 / 已退金额 / 订单号,None,None
+T11-2,missing,exact,review,未识别 paid,应收金额 / 已退金额 / 订单号,None,None
+T12-0,ambiguous,substring,wrong,通过,订单号 / 实付金额 / 实付金额 / 退款金额,"(1, 2, 4)",None
+T12-0,ambiguous,exact,review,多列冲突 paid,订单号 / 实付金额 / 实付金额 / 退款金额,None,None
+T12-1,ambiguous,substring,wrong,通过,退款金额 / 实付金额 / 实付金额 / 订单号,"(4, 2, 1)",None
+T12-1,ambiguous,exact,review,多列冲突 paid,退款金额 / 实付金额 / 实付金额 / 订单号,None,None
+T12-2,ambiguous,substring,wrong,通过,实付金额 / 实付金额 / 退款金额 / 订单号,"(4, 1, 3)",None
+T12-2,ambiguous,exact,review,多列冲突 paid,实付金额 / 实付金额 / 退款金额 / 订单号,None,None
+T13-0,ambiguous,substring,wrong,通过,订单号 / 流水号 / 实付金额 / 已退金额,"(1, 3, 4)",None
+T13-0,ambiguous,exact,review,多列冲突 order,订单号 / 流水号 / 实付金额 / 已退金额,None,None
+T13-1,ambiguous,substring,wrong,通过,已退金额 / 实付金额 / 流水号 / 订单号,"(3, 2, 1)",None
+T13-1,ambiguous,exact,review,多列冲突 order,已退金额 / 实付金额 / 流水号 / 订单号,None,None
+T13-2,ambiguous,substring,wrong,通过,流水号 / 实付金额 / 已退金额 / 订单号,"(1, 2, 3)",None
+T13-2,ambiguous,exact,review,多列冲突 order,流水号 / 实付金额 / 已退金额 / 订单号,None,None
+T14-0,missing,substring,review,未识别 refund,order_id / paid / shipping,None,None
+T14-0,missing,exact,review,未识别 refund,order_id / paid / shipping,None,None
+T14-1,missing,substring,review,未识别 refund,shipping / paid / order_id,None,None
+T14-1,missing,exact,review,未识别 refund,shipping / paid / order_id,None,None
+T14-2,missing,substring,review,未识别 refund,paid / shipping / order_id,None,None
+T14-2,missing,exact,review,未识别 refund,paid / shipping / order_id,None,None
+T15-0,distractor,substring,wrong,通过,主订单号 / 订单号 / 实收金额 / 退款金额,"(1, 3, 4)","(2, 3, 4)"
+T15-0,distractor,exact,correct,通过,主订单号 / 订单号 / 实收金额 / 退款金额,"(2, 3, 4)","(2, 3, 4)"
+T15-1,distractor,substring,correct,通过,退款金额 / 实收金额 / 订单号 / 主订单号,"(3, 2, 1)","(3, 2, 1)"
+T15-1,distractor,exact,correct,通过,退款金额 / 实收金额 / 订单号 / 主订单号,"(3, 2, 1)","(3, 2, 1)"
+T15-2,distractor,substring,correct,通过,订单号 / 实收金额 / 退款金额 / 主订单号,"(1, 2, 3)","(1, 2, 3)"
+T15-2,distractor,exact,correct,通过,订单号 / 实收金额 / 退款金额 / 主订单号,"(1, 2, 3)","(1, 2, 3)"
+T16-0,aliases,substring,correct,通过,交易编号 / 支付金额（元） / 已退金额（元）,"(1, 2, 3)","(1, 2, 3)"
+T16-0,aliases,exact,review,未识别 paid,交易编号 / 支付金额（元） / 已退金额（元）,None,"(1, 2, 3)"
+T16-1,aliases,substring,correct,通过,已退金额（元） / 支付金额（元） / 交易编号,"(3, 2, 1)","(3, 2, 1)"
+T16-1,aliases,exact,review,未识别 paid,已退金额（元） / 支付金额（元） / 交易编号,None,"(3, 2, 1)"
+T16-2,aliases,substring,correct,通过,支付金额（元） / 已退金额（元） / 交易编号,"(3, 1, 2)","(3, 1, 2)"
+T16-2,aliases,exact,review,未识别 paid,支付金额（元） / 已退金额（元） / 交易编号,None,"(3, 1, 2)"

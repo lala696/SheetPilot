@@ -1,0 +1,13 @@
+﻿strategy,category,n,correct,wrong,review,coverage_pct,wrong_among_accepted_pct
+exact,ALL,48,27,0,21,56.25,0.0
+substring,ALL,48,23,16,9,81.25,41.03
+exact,aliases,15,9,0,6,60.0,0.0
+substring,aliases,15,12,0,3,80.0,0.0
+exact,ambiguous,6,0,0,6,0.0,
+substring,ambiguous,6,0,6,0,100.0,100.0
+exact,distractor,12,12,0,0,100.0,0.0
+substring,distractor,12,5,7,0,100.0,58.33
+exact,missing,9,0,0,9,0.0,
+substring,missing,9,0,3,6,33.33,100.0
+exact,standard,6,6,0,0,100.0,0.0
+substring,standard,6,6,0,0,100.0,0.0
